@@ -1,0 +1,4 @@
+<xsl:template name="collapse-spaces">
+  <xsl:param name="s"/>
+  <xsl:value-of select="normalize-space($s)"/>
+</xsl:template>
